@@ -1,0 +1,24 @@
+[project]
+name = "swiss_accounting_integration"
+authors = [
+    { name = "Grynn", email = "paideepak@gmail.com" }
+]
+description = "ERPNexts functionality with Swiss QR Integration and Abacus Export"
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    # "frappe~=16.0.0" # Installed and managed by bench.
+    "PyPDF4",
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+# These dependencies are only installed when developer mode is enabled
+[tool.bench.dev-dependencies]
+# package_name = "~=1.1.0"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=16.0.0-dev,<17.0.0"
