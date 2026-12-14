@@ -9,7 +9,7 @@ app_description = "ERPNexts functionality with Swiss QR Integration and Abacus E
 app_icon = "octicon octicon-file-directory"
 app_color = "grey"
 app_email = "paideepak@gmail.com"
-app_license = "MIT"
+app_license = "agpl-3.0"
 fixtures = [{"dt": "Custom Field", "filters": [
     ["fieldname", "in", ("esr_reference_code", 'tax_code', 'exported_to_abacus')]]}]
 
